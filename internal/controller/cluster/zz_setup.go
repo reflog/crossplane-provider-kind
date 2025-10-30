@@ -9,8 +9,8 @@ import (
 
 	"github.com/crossplane/upjet/v2/pkg/controller"
 
-	cluster "github.com/crossplane/provider-kind/internal/controller/cluster/cluster/cluster"
-	providerconfig "github.com/crossplane/provider-kind/internal/controller/cluster/providerconfig"
+	cluster "github.com/reflog/crossplane-provider-kind/internal/controller/cluster/cluster/cluster"
+	providerconfig "github.com/reflog/crossplane-provider-kind/internal/controller/cluster/providerconfig"
 )
 
 // Setup creates all controllers with the supplied logger and adds them to

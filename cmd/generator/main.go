@@ -7,7 +7,7 @@ import (
 
 	"github.com/crossplane/upjet/v2/pkg/pipeline"
 
-	"github.com/crossplane/provider-kind/config"
+	"github.com/reflog/crossplane-provider-kind/config"
 )
 
 func main() {

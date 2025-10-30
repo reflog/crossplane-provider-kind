@@ -10,9 +10,9 @@ package namespaced
 import (
 	"k8s.io/apimachinery/pkg/runtime"
 
-	v1alpha1 "github.com/crossplane/provider-kind/apis/namespaced/cluster/v1alpha1"
-	v1alpha1namespaced "github.com/crossplane/provider-kind/apis/namespaced/v1alpha1"
-	v1beta1 "github.com/crossplane/provider-kind/apis/namespaced/v1beta1"
+	v1alpha1 "github.com/reflog/crossplane-provider-kind/apis/namespaced/cluster/v1alpha1"
+	v1alpha1namespaced "github.com/reflog/crossplane-provider-kind/apis/namespaced/v1alpha1"
+	v1beta1 "github.com/reflog/crossplane-provider-kind/apis/namespaced/v1beta1"
 )
 
 func init() {

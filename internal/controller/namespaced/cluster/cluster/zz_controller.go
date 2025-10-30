@@ -21,8 +21,8 @@ import (
 	"github.com/pkg/errors"
 	ctrl "sigs.k8s.io/controller-runtime"
 
-	v1alpha1 "github.com/crossplane/provider-kind/apis/namespaced/cluster/v1alpha1"
-	features "github.com/crossplane/provider-kind/internal/features"
+	v1alpha1 "github.com/reflog/crossplane-provider-kind/apis/namespaced/cluster/v1alpha1"
+	features "github.com/reflog/crossplane-provider-kind/internal/features"
 )
 
 // SetupGated adds a controller that reconciles Cluster managed resources.

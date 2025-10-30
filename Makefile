@@ -2,7 +2,7 @@
 # Setup Project
 
 PROJECT_NAME ?= provider-kind
-PROJECT_REPO ?= github.com/crossplane/$(PROJECT_NAME)
+PROJECT_REPO ?= github.com/reflog/crossplane-$(PROJECT_NAME)
 
 export TERRAFORM_VERSION ?= 1.5.7
 
@@ -11,16 +11,15 @@ export TERRAFORM_VERSION ?= 1.5.7
 TERRAFORM_VERSION_VALID := $(shell [ "$(TERRAFORM_VERSION)" = "`printf "$(TERRAFORM_VERSION)\n1.6" | sort -V | head -n1`" ] && echo 1 || echo 0)
 
 export TERRAFORM_PROVIDER_SOURCE ?= tehcyx/kind
-export TERRAFORM_PROVIDER_REPO ?= https://github.com/tehcyx/kind
+export TERRAFORM_PROVIDER_REPO ?= https://github.com/tehcyx/terraform-provider-kind
 export TERRAFORM_PROVIDER_VERSION ?= 0.9.0
 export TERRAFORM_PROVIDER_DOWNLOAD_NAME ?= terraform-provider-kind
-#https://github.com/tehcyx/terraform-provider-kind
 export TERRAFORM_PROVIDER_DOWNLOAD_URL_PREFIX ?= https://github.com/tehcyx/terraform-provider-kind/releases/download/v$(TERRAFORM_PROVIDER_VERSION)
 export TERRAFORM_NATIVE_PROVIDER_BINARY ?= terraform-provider-kind_v0.9.0
 export TERRAFORM_DOCS_PATH ?= site/content/docs
 
 
-PLATFORMS ?= linux_amd64 linux_arm64
+PLATFORMS ?= linux_amd64
 
 # -include will silently skip missing files, which allows us
 # to load those files with a target in the Makefile. If only
@@ -65,17 +64,17 @@ CRDDIFF_VERSION = v0.12.1
 # ====================================================================================
 # Setup Images
 
-REGISTRY_ORGS ?= ghcr.io/crossplane-contrib
+REGISTRY_ORGS ?= ghcr.io/reflog
 IMAGES = $(PROJECT_NAME)
 -include build/makelib/imagelight.mk
 
 # ====================================================================================
 # Setup XPKG
 
-XPKG_REG_ORGS ?= ghcr.io/crossplane-contrib
+XPKG_REG_ORGS ?= ghcr.io/reflo
 # NOTE(hasheddan): skip promoting on xpkg.crossplane.io as channel tags are
 # inferred.
-XPKG_REG_ORGS_NO_PROMOTE ?= ghcr.io/crossplane-contrib
+XPKG_REG_ORGS_NO_PROMOTE ?= ghcr.io/reflog
 XPKGS = $(PROJECT_NAME)
 -include build/makelib/xpkg.mk
 

@@ -6,13 +6,13 @@ import (
 
 	ujconfig "github.com/crossplane/upjet/v2/pkg/config"
 
-	clusterCluster "github.com/crossplane/provider-kind/config/cluster/cluster"
-	clusterNamespaced "github.com/crossplane/provider-kind/config/namespaced/cluster"
+	clusterCluster "github.com/reflog/crossplane-provider-kind/config/cluster/cluster"
+	clusterNamespaced "github.com/reflog/crossplane-provider-kind/config/namespaced/cluster"
 )
 
 const (
 	resourcePrefix = "kind"
-	modulePath     = "github.com/crossplane/provider-kind"
+	modulePath     = "github.com/reflog/crossplane-provider-kind"
 )
 
 //go:embed schema.json

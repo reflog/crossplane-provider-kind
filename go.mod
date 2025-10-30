@@ -1,4 +1,4 @@
-module github.com/crossplane/provider-kind
+module github.com/reflog/crossplane-provider-kind
 
 go 1.24.7
 

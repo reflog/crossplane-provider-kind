@@ -34,14 +34,14 @@ import (
 	metricsserver "sigs.k8s.io/controller-runtime/pkg/metrics/server"
 	"sigs.k8s.io/controller-runtime/pkg/webhook"
 
-	apisCluster "github.com/crossplane/provider-kind/apis/cluster"
-	apisNamespaced "github.com/crossplane/provider-kind/apis/namespaced"
-	"github.com/crossplane/provider-kind/config"
-	"github.com/crossplane/provider-kind/internal/clients"
-	controllerCluster "github.com/crossplane/provider-kind/internal/controller/cluster"
-	controllerNamespaced "github.com/crossplane/provider-kind/internal/controller/namespaced"
-	"github.com/crossplane/provider-kind/internal/features"
-	"github.com/crossplane/provider-kind/internal/version"
+	apisCluster "github.com/reflog/crossplane-provider-kind/apis/cluster"
+	apisNamespaced "github.com/reflog/crossplane-provider-kind/apis/namespaced"
+	"github.com/reflog/crossplane-provider-kind/config"
+	"github.com/reflog/crossplane-provider-kind/internal/clients"
+	controllerCluster "github.com/reflog/crossplane-provider-kind/internal/controller/cluster"
+	controllerNamespaced "github.com/reflog/crossplane-provider-kind/internal/controller/namespaced"
+	"github.com/reflog/crossplane-provider-kind/internal/features"
+	"github.com/reflog/crossplane-provider-kind/internal/version"
 )
 
 const (

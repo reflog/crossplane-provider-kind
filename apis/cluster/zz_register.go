@@ -10,9 +10,9 @@ package cluster
 import (
 	"k8s.io/apimachinery/pkg/runtime"
 
-	v1alpha1 "github.com/crossplane/provider-kind/apis/cluster/cluster/v1alpha1"
-	v1alpha1cluster "github.com/crossplane/provider-kind/apis/cluster/v1alpha1"
-	v1beta1 "github.com/crossplane/provider-kind/apis/cluster/v1beta1"
+	v1alpha1 "github.com/reflog/crossplane-provider-kind/apis/cluster/cluster/v1alpha1"
+	v1alpha1cluster "github.com/reflog/crossplane-provider-kind/apis/cluster/v1alpha1"
+	v1beta1 "github.com/reflog/crossplane-provider-kind/apis/cluster/v1beta1"
 )
 
 func init() {
