@@ -1,13 +1,13 @@
 package config
 
 import (
-// Note(turkenh): we are importing this to embed provider schema document
-_ "embed"
+	// Note(turkenh): we are importing this to embed provider schema document
+	_ "embed"
 
-ujconfig "github.com/crossplane/upjet/v2/pkg/config"
+	ujconfig "github.com/crossplane/upjet/v2/pkg/config"
 
-clusterCluster "github.com/crossplane/provider-kind/config/cluster/cluster"
-clusterNamespaced "github.com/crossplane/provider-kind/config/namespaced/cluster"
+	clusterCluster "github.com/crossplane/provider-kind/config/cluster/cluster"
+	clusterNamespaced "github.com/crossplane/provider-kind/config/namespaced/cluster"
 )
 
 const (
